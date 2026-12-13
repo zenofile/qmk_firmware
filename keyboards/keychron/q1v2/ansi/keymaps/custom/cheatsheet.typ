@@ -156,7 +156,7 @@
   // Row 2
   km("Tab"), k("Q"), k("W"), k("E"), k("R"), k("T"), k("Y"), k("U"), k("I"), k("O"), k("P"), k("["), k("]"), k("\\ |"), kn("PgDn"),
   // Row 3
-  kl("Esc", sub: "hold: MOUSE"), k("A"), k("S"), k("D"), k("F"), k("G"), k("H"), k("J"), k("K"), k("L"), k(";"), k("'"), km("Enter"), ks("Home", sub: "2× End"),
+  kl("Esc", sub: "hold: MOUSE"), k("A"), k("S"), k("D"), k("F"), k("G"), k("H"), k("J"), k("K"), k("L"), k(";"), k("'"), km("Enter"), ks("End", sub: "2× Home"),
   // Row 4
   km("LShift"), k("Z"), k("X"), k("C"), k("V"), k("B"), k("N"), k("M"), k(","), k("."), k("/"), km("RShift"), kn("↑"),
   // Row 5
@@ -371,7 +371,7 @@
 #render-layer(
   "BASE Layer",
   "LAYER 0",
-  "Default typing layer · Hold Caps for MOUSE · Tap Caps for Esc · Double-tap Home for End",
+  "Default typing layer · Hold Caps for MOUSE · Tap Caps for Esc · Double-tap End for Home",
   layer-base,
   show-ghost: false,
 )
@@ -424,7 +424,7 @@
     *Precision Mode:* Hold `F` (`MS_ACL0`) while moving cursor (`H J K L` or arrows) for slow speed (\~330 px/s).\
     *Fast Mode:* Hold `G` (`MS_ACL2`) to speed up cursor.\
     *Modifiers in Mouse:* `LShift`, `LCtrl`, `LGui`, and `Fn` pass through (e.g. `LShift` + click or scroll works).\
-    *Home / End Tap Dance:* Tap `Home` once for `Home`, double-tap for `End`. Instant no-delay: `Fn` + `←`/`→`/`Home`.
+    *End / Home Tap Dance:* Tap `End` once for `End`, double-tap for `Home`. Instant no-delay: `Fn` + `←`/`→`/`Home`.
   ],
   card("Firmware Settings")[
     *Debounce:* `asym_eager_defer_pk` (0 ms press latency, 5 ms release defer).\
